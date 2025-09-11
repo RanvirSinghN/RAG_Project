@@ -11,7 +11,7 @@ The model works by looping through each pdf file inside the folder 'Lectures' an
 
 Once the overall list of facts is ready, I then used google's BERT software to embed each string in the list to make up and map the vector databse 'embedded_data_source'. 
 
-Then the searcg function uses cosine similarites after embedding the user query and comparing it with the data embedddiings to see which match the prompt most. Then currently the top 5 chunks are returned ia the k value which can be altered. 
+Then the search function uses cosine similarites after embedding the user query and comparing it with the data embedddiings to see which match the prompt most. Then currently the top 5 chunks are returned ia the k value which can be altered. 
 
 I played around with different quesies in the 'test' cell and output what top 5 chunks come up for each question. 
 
