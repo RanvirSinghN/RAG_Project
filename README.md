@@ -17,4 +17,6 @@ I played around with different quesies in the 'test' cell and output what top 5 
 
 THe final cell then formats the prompt using gpt 4.1 mini and runs the whole model based on the user query. 
 
+PLEASE NOTE: To run program an open api key is required 
+
 
